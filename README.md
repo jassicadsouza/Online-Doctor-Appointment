@@ -148,24 +148,40 @@ DELETE /api/appointments/:id
 ## 🚀 Installation
 
 ### Clone the Repository
+
+```
 https://github.com/jassicadsouza/Online-Doctor-Appointment
+```
 
 ### Navigate to the Project
+
+```bash
 cd doctor-appointment-system
+```
 
 ### Install Backend Dependencies
+
+```bash
 cd server
 npm install
+```
 
 ### Install Frontend Dependencies
+
+```bash
 cd client
 npm install
+```
 
 ### Create Environment Variables
+
 Create a `.env` file in the backend directory:
+
+```env
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
+```
 
 ### Run Backend
 
@@ -174,8 +190,10 @@ npm run server
 ```
 
 ### Run Frontend
-npm start
 
+```bash
+npm start
+```
 ## 📚 What I Learned
 
 - Building Full-Stack Applications with MERN
