@@ -3,6 +3,7 @@ The Online Doctor Appointment System is a full-stack web application built using
 The application follows a modern client-server architecture and uses RESTful APIs to facilitate communication between the frontend and backend. API endpoints were extensively tested using Postman to ensure reliable CRUD operations and seamless data management.
 
 **Features**
+
 **Patient Features**
 1. User registration and authentication
 2. Secure login system
@@ -11,11 +12,13 @@ The application follows a modern client-server architecture and uses RESTful API
 5. Cancel appointments
 6. Update appointment details
 7. Responsive user interface
+   
 **Doctor Features**
 1. Manage appointment schedules
 2. View patient appointments
 3. Approve or manage bookings
 4. Track daily appointment records
+   
 **System Features**
 1. RESTful API architecture
 2. Full CRUD operations
