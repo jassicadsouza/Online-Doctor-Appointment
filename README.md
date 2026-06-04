@@ -168,7 +168,10 @@ MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 
 ### Run Backend
+
+```bash
 npm run server
+```
 
 ### Run Frontend
 npm start
